@@ -4,6 +4,14 @@ A full-stack project management dashboard built with Node.js, Express, PostgreSQ
 
 This application allows users to register, log in, create projects, manage tasks, and securely manage their account.
 
+## Screenshots
+
+### Dashboard
+![Dashboard](./screenshots/dashboard.png)
+
+### Project View
+![Project View](./screenshots/project.png)
+
 ---
 
 ## Features
